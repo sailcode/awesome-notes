@@ -18,9 +18,9 @@
 
 ## 💻 Languages
 
+- **Python** — 20
 - **TypeScript** — 20
-- **Python** — 19
-- **JavaScript** — 7
+- **JavaScript** — 6
 - **Java** — 5
 - **Go** — 4
 - **HTML** — 3
@@ -33,4 +33,4 @@
 
 Automatically synchronized by GitHub Actions.
 
-_Last updated: 2026-12-04 20:48 UTC_
+_Last updated: 2026-12-05 20:27 UTC_
