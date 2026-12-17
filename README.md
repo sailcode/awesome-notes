@@ -2,7 +2,7 @@
 
 > Automatically synchronized collection of repositories I've starred on GitHub.
 
-**Total: 72 repositories**
+**Total: 73 repositories**
 
 ## 📚 Browse
 
@@ -10,7 +10,7 @@
 
 ## 📂 Categories
 
-- [🤖 AI / Agent](stars.md#ai--agent) — 43
+- [🤖 AI / Agent](stars.md#ai--agent) — 44
 - [🎨 Frontend](stars.md#frontend) — 11
 - [⚙️ Backend](stars.md#backend) — 2
 - [🛠️ DevTools](stars.md#devtools) — 1
@@ -18,7 +18,7 @@
 
 ## 💻 Languages
 
-- **Python** — 20
+- **Python** — 21
 - **TypeScript** — 20
 - **JavaScript** — 6
 - **Java** — 5
@@ -33,4 +33,4 @@
 
 Automatically synchronized by GitHub Actions.
 
-_Last updated: 2026-12-16 21:01 UTC_
+_Last updated: 2026-12-17 17:54 UTC_
