@@ -18,7 +18,7 @@
 
 ## 💻 Languages
 
-- **Python** — 20
+- **Python** — 21
 - **TypeScript** — 20
 - **JavaScript** — 7
 - **Java** — 5
@@ -26,11 +26,11 @@
 - **HTML** — 3
 - **Rust** — 2
 - **Shell** — 1
-- **Objective-C** — 1
 - **CSS** — 1
+- **C++** — 1
 
 ---
 
 Automatically synchronized by GitHub Actions.
 
-_Last updated: 2026-12-31 19:48 UTC_
+_Last updated: 2027-01-01 19:49 UTC_
